@@ -24,6 +24,30 @@
           "value": "这些多项式是 Losanitsch 三角形各行的生成多项式。对其余正整数下标，推论 3.2 给出真因式分解，且大于 1 的奇数下标也可直接由式 (3.2) 分解。第 3.3 题给出按下标分类时的不可约一侧。"
         }
       },
+      "review": {
+        "boundary_cases": "Exponent zero and exponent one have indices one and two. The closed form at those indices agrees with Example Three dot One.",
+        "correspondence": {
+          "conclusion": "Every polynomial at a power of two index is irreducible over the rational numbers.",
+          "correspondence": "Lean uses the natural quotient and remainder by two for the two exponents in the parity term. The constant embedding makes one half a rational scalar in the polynomial ring.",
+          "definitions": "Equation Three dot One introduces the generating polynomial. Equation Three dot Two gives the sum of the ordinary binomial term and the parity dependent term, multiplied by one half.",
+          "hypotheses": "The polynomial index is positive. The target obtains such an index from every nonnegative integral exponent by taking two to that power.",
+          "reviewer": "site-review-DkIIz-5Crju617EH1CiX8c3G4intcYmIycP3qSsq4yg",
+          "scope": "The proposition is the irreducibility direction posed in Problem Three dot Three. Its rational coefficient ring and first exponent follow the explicit reading in the fixed dossier.",
+          "source_statement": "Section Three of the authors’ first arXiv version defines the necklace family on page ten and asks for irreducibility at powers of two in Problem Three dot Three on page eleven."
+        },
+        "dependencies": "The target imports Mathlib for rational polynomials and irreducibility. The written proof and the previous general criterion supply attribution and proof evidence.",
+        "domains": "The exponent and index are natural numbers, and the indeterminate belongs to the polynomial ring over the rational numbers.",
+        "evidence": {
+          "audit_sha256": "96afcf8ed6adc86ebb26f2a9400db811d2b8bf3354b8206247d26606f381fc7c",
+          "owner_pull_request": 2,
+          "proposal_sha256": "e0cd3e2ef72150233c246d668d65e23f7ec31d4e8b817505faf798ea8b3b4bc5"
+        },
+        "nonvacuity": "The quantification includes exponent zero and has no separate antecedent. The generated indices are always positive.",
+        "preparer": "site-publication-e2a7f030e92bac1b9b97d48302d3a037eebb8474",
+        "reviewer": "site-review-DkIIz-5Crju617EH1CiX8c3G4intcYmIycP3qSsq4yg",
+        "source_sha256": "a21aeeb85d4e1fe6890e52f08d01d5d0110309f3de021a900c2e56b326606d01",
+        "target_digest": "f3fa715d76be70179dec2c300e65d80cb734f7a99dfcf42c70eb57f53c74256c"
+      },
       "source": {
         "authors": [
           "Tewodros Amdeberhan",
@@ -36,7 +60,7 @@
         "revision": "e2a7f030e92bac1b9b97d48302d3a037eebb8474",
         "sha256": "a21aeeb85d4e1fe6890e52f08d01d5d0110309f3de021a900c2e56b326606d01"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f3fa715d76be70179dec2c300e65d80cb734f7a99dfcf42c70eb57f53c74256c"
     }
   }

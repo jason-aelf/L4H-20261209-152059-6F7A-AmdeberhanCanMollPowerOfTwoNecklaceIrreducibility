@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The lowest index used by the target is one. The Lean definition also gives the constant one at index zero, which the target never uses.",
+      "clause": "necklace-domain",
+      "conclusion": "This clause introduces a member of the necklace polynomial family in the rational coefficient ring for the indicated index.",
+      "definitions": "The variable is the indeterminate of a polynomial with rational coefficients. The paper defines the same polynomial by its necklace binomial coefficients.",
+      "dependencies": "The rational coefficient type, polynomial ring and indeterminate come from Mathlib. The source object is defined by the authors in equation Three dot One.",
+      "hypotheses": "The manuscript defines the family for positive indices. Every power of two of a natural exponent lies in this domain.",
+      "nonvacuity": "The index one occurs at exponent zero and yields the linear polynomial shown in the first example of Section Three.",
+      "quantifiers": "The source considers each positive integer index. The Lean definition accepts a natural number and is used in the target at every power of two.",
+      "scope_and_credit": "Amdeberhan, Can and Moll introduce these generating polynomials. The fixed dossier makes the rational coefficient ring of the problem explicit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index one the floor exponent vanishes and the parity exponent is one. At even indices the parity exponent vanishes.",
+      "clause": "necklace-formula",
+      "conclusion": "The two summands give the polynomial of equation Three dot Two after multiplication of their sum by one half.",
+      "definitions": "The rational scalar one half multiplies the whole sum. The first summand has the given index as exponent. Natural division and remainder supply the last two exponents.",
+      "dependencies": "Mathlib supplies the embedding of rational constants and the operations on polynomials. The formula in the paper supplies the closed form.",
+      "hypotheses": "For a positive natural index, division by two gives the floor and remainder modulo two gives its parity. The coefficient ring contains the inverse of two.",
+      "nonvacuity": "At indices one and two the expression gives respectively the linear and quadratic polynomials listed in the source example.",
+      "quantifiers": "The displayed formula defines the polynomial at each positive index. The Lean expression binds the index throughout the two summands.",
+      "scope_and_credit": "Equation Three dot Two of the original paper is the authors’ explicit formula for the generating polynomial in the preceding equation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The exponent zero gives index one and the exponent one gives index two. The paper lists both polynomials in its first example in Section Three.",
+      "clause": "power-of-two-irreducibility",
+      "conclusion": "Problem Three dot Three asks for a proof of irreducibility. The Lean proposition states this positive conclusion for every permitted exponent.",
+      "definitions": "The target uses the necklace polynomial defined above and irreducibility in the ring of polynomials with rational coefficients.",
+      "dependencies": "The proposition uses only the local polynomial definition and the Mathlib irreducibility predicate on the rational polynomial ring.",
+      "hypotheses": "Every permitted exponent gives a positive polynomial index. The statement requires no further condition on that exponent or on the indeterminate.",
+      "nonvacuity": "There are actual instances at exponents zero and one, and the universal assertion has no antecedent that could exclude them.",
+      "quantifiers": "The target universally binds a natural exponent, including zero, and forms the corresponding power of two as the polynomial index.",
+      "scope_and_credit": "The original question belongs to Amdeberhan, Can and Moll. The fixed Trureturing dossier supplies a written proof for the full rational assertion and records a separate Lean scratch verification.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e0cd3e2ef72150233c246d668d65e23f7ec31d4e8b817505faf798ea8b3b4bc5",
+  "repository": "lean4human/L4H-20261209-152059-6F7A-AmdeberhanCanMollPowerOfTwoNecklaceIrreducibility",
+  "reviewer_operation": "site-review-DkIIz-5Crju617EH1CiX8c3G4intcYmIycP3qSsq4yg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source defines necklace polynomials by their generating coefficients and supplies the explicit formula used by the frozen target. The three clauses cover the positive index and rational coefficient ring, every term and exponent in the closed form, and the positive irreducibility assertion at every power of two. The original example gives the first index. The fixed dossier explicitly records the rational coefficient ring and the range of nonnegative exponents for the same question. The authors’ odd multiple divisibility statement supplies context for the separate reducibility direction.",
+  "source_digest": "a21aeeb85d4e1fe6890e52f08d01d5d0110309f3de021a900c2e56b326606d01",
+  "target_id": "proposition"
+}
